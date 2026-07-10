@@ -1,0 +1,46 @@
+lib/
+├── app/
+│   ├── app.dart
+│   └── theme/
+│       └── app_theme.dart
+│
+├── core/
+│   ├── errors/
+│   │   ├── app_exception.dart
+│   │   └── failure.dart
+│   └── utils/
+│       ├── card_formatter.dart
+│       ├── card_masker.dart
+│       ├── card_brand_detector.dart
+│       ├── expiry_validator.dart
+│       └── luhn_validator.dart
+│
+├── features/
+│   └── cards/
+│       ├── data/
+│       │   ├── datasources/
+│       │   │   ├── cards_local_datasource.dart
+│       │   │   └── cards_mock_datasource.dart
+│       │   ├── models/
+│       │   │   └── bank_card_model.dart
+│       │   └── repositories/
+│       │       └── cards_repository_impl.dart
+│       │
+│       ├── domain/
+│       │   ├── entities/
+│       │   │   └── bank_card.dart
+│       │   └── repositories/
+│       │       └── cards_repository.dart
+│       │
+│       └── presentation/
+│           ├── controllers/
+│           │   └── cards_controller.dart
+│           ├── pages/
+│           │   ├── cards_page.dart
+│           │   └── add_card_page.dart
+│           └── widgets/
+│               ├── bank_card_tile.dart
+│               ├── cards_empty_view.dart
+│               └── card_brand_icon.dart
+│
+└── main.dart
