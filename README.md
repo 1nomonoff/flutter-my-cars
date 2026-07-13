@@ -59,7 +59,15 @@ Qo‘shimcha: `screenshots/03_add_card_filled.png`, `screenshots/05_list_dark.pn
 
 ## APK yuklab olish
 
-Release APK: [GitHub Releases](https://github.com/1nomonoff/flutter-my-cars/releases)
+Telefoningizda brauzer ochib shu linkga kiring:  
+**[⬇ APK yuklab olish (v1.0.0)](https://github.com/1nomonoff/flutter-my-cars/releases/latest)**
+
+1. Sahifada **Assets** bo‘limini oching  
+2. `my_cards-v1.0.0.apk` (yoki `*.apk`) faylini bosing — yuklab olish boshlanadi  
+3. Yuklab bo‘lgach faylni oching va **O‘rnatish** ni bosing  
+4. Agar so‘ralsa: **Noma’lum manbalardan o‘rnatishga ruxsat** bering (faqat shu brauzer uchun)
+
+> Play Store emas — to‘g‘ridan-to‘g‘ri APK.
 
 ## Qilinmagan / soddalashtirilgan
 
