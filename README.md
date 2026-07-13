@@ -57,6 +57,24 @@ Stitch light asosida: Primary `#1A237E`, filter chip’lar (Hamma / Virtual / Hu
 
 Qo‘shimcha: `screenshots/03_add_card_filled.png`, `screenshots/05_list_dark.png`, `screenshots/09_loading.png`.
 
+## APK yuklab olish
+
+Release APK: [GitHub Releases](https://github.com/1nomonoff/flutter-my-cars/releases)
+
+Yangi versiya chiqarish (GitHub Actions avtomatik APK build qilib Release ga yuklaydi):
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+Lokal build:
+
+```bash
+flutter build apk --release
+# → build/app/outputs/flutter-apk/app-release.apk
+```
+
 ## Qilinmagan / soddalashtirilgan
 
 - Dark theme tanlovi qurilmada saqlanmaydi — faqat session ichida.
